@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Script de diagnostic pour identifier où le processus Voicebot se bloque.
+Script de diagnostic pour identifier où le processus Stimm se bloque.
 
 Ce script teste chaque étape de la chaîne voix -> STT -> LLM -> TTS
 """
@@ -183,7 +183,7 @@ async def test_step_4_integration():
 
 async def main():
     """Main diagnostic function"""
-    logger.info("🔍 Voicebot Diagnostic Starting")
+    logger.info("🔍 Stimm Diagnostic Starting")
     logger.info("=" * 60)
     
     tests = [
